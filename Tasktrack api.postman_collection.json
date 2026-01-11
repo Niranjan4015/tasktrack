@@ -1,0 +1,173 @@
+{
+	"info": {
+		"_postman_id": "6084e78d-23d3-4dcc-8b59-39d76b746505",
+		"name": "Tasktrack api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51416673",
+		"_collection_link": "https://rubikaclasher-5888467.postman.co/workspace/Rubika-A's-Workspace~bd2f7d87-72c5-4d2e-88d8-de038029f431/collection/51416673-6084e78d-23d3-4dcc-8b59-39d76b746505?action=share&source=collection_link&creator=51416673"
+	},
+	"item": [
+		{
+			"name": "Register",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "Login",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/login?email=test@gmail.com&password=123456",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"login"
+							],
+							"query": [
+								{
+									"key": "email",
+									"value": "test@gmail.com"
+								},
+								{
+									"key": "password",
+									"value": "123456"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "date",
+							"value": "Sun, 11 Jan 2026 11:42:29 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "127"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZXhwIjoxNzY4MTY3NzUwfQ.AxjiHAP0c1AD2Em3cccwighHZEg3OmeQSydZ2Gq5yWY\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Get Requests",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "Get Requests",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:8000/tasks?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZXhwIjoxNzY4MTY3NzUwfQ.AxjiHAP0c1AD2Em3cccwighHZEg3OmeQSydZ2Gq5yWY",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"tasks"
+							],
+							"query": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZXhwIjoxNzY4MTY3NzUwfQ.AxjiHAP0c1AD2Em3cccwighHZEg3OmeQSydZ2Gq5yWY"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "date",
+							"value": "Sun, 11 Jan 2026 11:45:15 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "148"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"user_id\": 1,\n        \"title\": \"\",\n        \"id\": 1\n    },\n    {\n        \"user_id\": 1,\n        \"title\": \"\",\n        \"id\": 2\n    },\n    {\n        \"user_id\": 1,\n        \"title\": \"clean room\",\n        \"id\": 8\n    },\n    {\n        \"user_id\": 1,\n        \"title\": \"take bath\",\n        \"id\": 9\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "Add Task",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/tasks?title=My first task&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZXhwIjoxNzY4MTY3NzUwfQ.AxjiHAP0c1AD2Em3cccwighHZEg3OmeQSydZ2Gq5yWY",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"tasks"
+					],
+					"query": [
+						{
+							"key": "title",
+							"value": "My first task"
+						},
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZXhwIjoxNzY4MTY3NzUwfQ.AxjiHAP0c1AD2Em3cccwighHZEg3OmeQSydZ2Gq5yWY"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
